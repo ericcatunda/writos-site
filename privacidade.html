@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · WritOS</title>
+<meta name="description" content="Como o WritOS trata os seus textos e as suas contas.">
+<style>
+  :root{--fundo:#E9E6DE;--tinta:#22241E;--suave:#4E5248;--linha:#cfcabe;--destaque:#3d5a80}
+  @media (prefers-color-scheme: dark){:root{--fundo:#1c1d1a;--tinta:#ecebe6;--suave:#b5b3aa;--linha:#3a3b36;--destaque:#9db4d6}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fundo);color:var(--tinta);font:18px/1.65 Georgia,"Times New Roman",serif}
+  main{max-width:680px;margin:0 auto;padding:56px 20px 56px}
+  h1{font-size:36px;line-height:1.15;margin:0 0 6px}
+  h2{font-size:21px;margin:36px 0 6px}
+  p,li{color:var(--suave)}
+  .data{font-size:15px}
+  a{color:var(--destaque)}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">WritOS</a></p>
+  <h1>Política de privacidade</h1>
+  <p class="data">Atualizada em 8 de dezembro de 2026.</p>
+
+  <p>O WritOS é um computador só para escrever. Os textos ficam guardados no próprio aparelho. Esta página diz o que sai dele, quando e para onde.</p>
+
+  <h2>Quem desenvolve não recebe nada</h2>
+  <p>O WritOS não tem servidor próprio, conta, cadastro, propaganda nem coleta de uso. Quem desenvolve o WritOS não recebe os seus textos, as suas contas nem nenhuma informação sobre como você usa o aparelho.</p>
+
+  <h2>Cópia na nuvem com o Google Drive</h2>
+  <p>Se você conectar o Google Drive, o WritOS pede ao Google só o acesso <b>drive.file</b>: ele cria uma pasta "WritOS" no seu Drive e só enxerga essa pasta e os arquivos que ele mesmo criou. O resto do seu Drive fica invisível para ele.</p>
+  <ul>
+    <li><b>O que vai para o Google:</b> uma cópia de cada texto escrito no aparelho, como arquivo ou, se você ligar a edição no Google Docs, como documento do Docs.</li>
+    <li><b>O que vem do Google:</b> o seu e-mail, para mostrar qual conta está conectada, e, com a edição no Google Docs ligada, as mudanças que você fizer nesses documentos, para atualizar o texto no aparelho.</li>
+    <li><b>Onde fica o acesso:</b> a autorização (token) fica guardada só no aparelho, num arquivo que apenas o sistema lê. Ela não é enviada a ninguém além do próprio Google.</li>
+    <li><b>Como desfazer:</b> "Desconectar" na tela de Cópia na nuvem cancela o acesso também no Google. Você também pode removê-lo em myaccount.google.com, em Segurança, Apps de terceiros. Os arquivos que já estão no seu Drive continuam lá, e são seus.</li>
+  </ul>
+  <p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, inclusive os requisitos de uso limitado. O WritOS usa esses dados só para copiar e atualizar os seus textos. Não os vende, não os usa para publicidade e não os transfere a terceiros.</p>
+
+  <h2>Cópia na nuvem com o Nextcloud</h2>
+  <p>Se você conectar um Nextcloud, os textos vão para uma pasta "WritOS" no servidor que você indicar, com uma senha de aplicativo criada por esse servidor só para o WritOS. A senha fica só no aparelho, e "Desconectar" a cancela também no servidor.</p>
+
+  <h2>Inteligência artificial</h2>
+  <p>A IA é opcional e usa a conta que você cadastrar num provedor (como OpenRouter, Anthropic, OpenAI, Google ou DeepSeek). Só o trecho que você mandar para a IA vai para esse provedor, e o tratamento dele segue a política do provedor escolhido. A chave fica só no aparelho.</p>
+
+  <h2>Ferramentas e páginas da web</h2>
+  <p>As ferramentas (dicionário, sinônimos, pesquisa e outras) consultam os sites indicados em cada uma, e as pesquisas vão ao DuckDuckGo. O aparelho baixa a página e mostra o texto e as imagens dela, sem guardar cookies. Quando a página precisa de JavaScript, ela é montada num navegador à parte, que não recebe os seus textos e bloqueia anúncios e rastreadores conhecidos.</p>
+
+  <h2>Rede de casa</h2>
+  <p>Se você ligar "Compartilhar na rede", qualquer aparelho da mesma rede consegue ler e baixar os seus textos, sem senha, até você desligar.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas sobre esta política: <a href="https://github.com/ericcatunda/writos-site/issues">escreva aqui</a>.</p>
+</main>
+</body>
+</html>
